@@ -1,5 +1,3 @@
-# Fuse.Firebase
-
 This project is to make full Firebase bindings for Fuse.
 
 Currently Authentication is implemented for the Email, Google & Facebook providers.
