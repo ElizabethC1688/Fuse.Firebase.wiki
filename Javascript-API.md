@@ -1,5 +1,3 @@
-# Firebase API
-
 As a community we will fill this out but for now it's just the Authentication module.
 
 We are trying to keep things as seperate as possible so we
