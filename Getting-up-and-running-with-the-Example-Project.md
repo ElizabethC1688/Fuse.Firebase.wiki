@@ -118,7 +118,7 @@ We are going to allow multiple accounts with the same email address for now. We 
 ![](https://github.com/cbaggers/Fuse.Firebase/blob/master/docs/wikiResources/13.jpeg)
 - Choose `Android`
 - Enter `com.apps.authexample` name as both the `Class Name` and the `Google Play Package Name`. It is not a valid `Google Play Package Name` but it serves well as a placeholder during development
-- Enter your `Key Hashes`. If you dont have release hashes yet use `keytool -exportcert -alias androiddebugkey -keystore ~/.android/debug.keystore | openssl sha1 -binary | openssl base64` to get your debug key hash. **WARNING** test you password on the `keytool -exportcert -alias androiddebugkey -keystore ~/.android/debug.keystore` portion first as if you enter the wrong password you will get the hash of the 'you entered and incorrect password' message :)
+- Enter your `Key Hashes`. If you dont have release hashes yet use `keytool -exportcert -alias androiddebugkey -keystore ~/.android/debug.keystore | openssl sha1 -binary | openssl base64` to get your debug key hash. **WARNING** test your password on the `keytool -exportcert -alias androiddebugkey -keystore ~/.android/debug.keystore` portion first as if you enter the wrong password you will get the hash of the 'you entered and incorrect password' message :)
 - You can also turn on `Single Sign On` if you like (We do in the example).
 
 ![](https://github.com/cbaggers/Fuse.Firebase/blob/master/docs/wikiResources/14.jpeg)
