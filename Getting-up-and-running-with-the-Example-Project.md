@@ -97,6 +97,12 @@ We are going to allow multiple accounts with the same email address for now. We 
 
 ![](https://github.com/cbaggers/Fuse.Firebase/blob/master/docs/wikiResources/8.jpeg)
 
+- Open your GoogleService-Info.plist file and copy the string paired to `REVERSED_CLIENT_ID` 
+- Paste this as your `iOS->PList->UriSchemes` value in your `unoproj` file
+- Open your `google-services.json` file
+- Copy your `client->oauth_client->client_id` value
+- Paste this as your `Google->RequestID` value in your `unoproj` file
+
 ## Facebook Authentication Setup
 - Go to [https://developers.facebook.com/](https://developers.facebook.com/) and create a new app (you will of course need an account)
 
