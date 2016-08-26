@@ -100,7 +100,7 @@ We are going to allow multiple accounts with the same email address for now. We 
 - Open your GoogleService-Info.plist file and copy the string paired to `REVERSED_CLIENT_ID` 
 - Paste this as your `iOS->PList->UriSchemes` value in your `unoproj` file
 - Open your `google-services.json` file
-- Copy your `client->oauth_client->client_id` value
+- Copy your `client->client_id` value (the one with `client_type: 3`
 - Paste this as your `Google->RequestID` value in your `unoproj` file
 
 ## Facebook Authentication Setup
