@@ -157,7 +157,7 @@ Use: `fuse build -t=android -DGRADLE`
 
 ### Build for iOS
 
-Use: `fuse build -t=iOS -COCOAPODS`
+Use: `fuse build -t=iOS -DCOCOAPODS`
 
 ### Using the example app
 
