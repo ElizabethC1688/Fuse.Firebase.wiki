@@ -45,7 +45,9 @@ If you want an overview of the JS API see [this wiki page](https://github.com/cb
 ![](https://github.com/cbaggers/Fuse.Firebase/blob/master/docs/wikiResources/1.jpeg)
 - Set the package name to `com.apps.authexample`
 [https://github.com/cbaggers/Fuse.Firebase/blob/master/docs/wikiResources/2.jpeg]
-- Set the 'Debug signing certificate SHA-1' to the debug sha1 you get from running `keytool -exportcert -list -v -alias androiddebugkey -keystore ~/.android/debug.keystore`
+- Set the 'Debug signing certificate SHA-1' to the debug sha1 you get from running:
+  - in osx: `keytool -exportcert -list -v -alias androiddebugkey -keystore ~/.android/debug.keystore`
+  - in windows: `keytool -exportcert -list -v -alias androiddebugkey -keystore %USERPROFILE%\.android\debug.keystore`
 - Save the config file & copy to your project directory next to the `unoproj`
 
 ![](https://github.com/cbaggers/Fuse.Firebase/blob/master/docs/wikiResources/3.jpeg)
