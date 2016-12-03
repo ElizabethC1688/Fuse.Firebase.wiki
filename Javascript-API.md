@@ -179,11 +179,11 @@ It returns a promise of a `string`
 
 #### Example
 ```
-FirebaseUser.updateProfile(newEmailAddress);
+FirebaseUser.updateEmail(newEmailAddress);
 ```
 
 
-### Function - updateEmail(newEmailAddressString)
+### Function - delete();
 
 This function attempts to delete the currently authenticated user from Firebase.
 
